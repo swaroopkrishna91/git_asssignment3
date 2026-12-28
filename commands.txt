@@ -1,0 +1,43 @@
+  509  cd ..
+  510  cd Assignment_3
+  511  git init
+  512  git branch -c develop
+  513  git branch
+  514  git switch develop
+  515  git branch -c develop
+  516  git add . && git commit -m "Main Branch"
+  517  git branch -c develop
+  518  touch main.txt
+  519  git add . && git commit -m "Main.txt Added"
+  520  git branch -c develop
+  521  git branch -c F1
+  522  git branch -c F2
+  523  git branch
+  524  git switch develop 
+  525  touch develop
+  526  mv develop develop.txt
+  527  ls
+  528  git switch F1 
+  529  touch F1.txt
+  530  git add . && git commit -m "F1.txt Added"
+  531  git switch F2
+  532  touch F2.txt
+  533  git status
+  534  git add . && git commit -m "F2.txt Added"
+  535  git remote add origin https://github.com/swaroopkrishna91/git_asssignment3.git
+  536  git switch main
+  537  git push -u origin main
+  538  git switch develop 
+  539  git push 
+  540  git push -u origin develop
+  541  git switch F1
+  542  git push -u origin F1
+  543  git switch F1 && git push -u origin F2
+  544  git switch F2 && git push -u origin F2
+  545  git log --online
+  546  git log --oneline
+  547  git branch -D F2
+  548  git switch main
+  549  git branch -D F2
+  550  git push origin --delete F2
+  551  history > commands.txt
